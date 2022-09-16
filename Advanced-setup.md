@@ -1,5 +1,3 @@
-# Advanced setup
-
 ### Install a specific version of the tello-sdk
 ```console
 user@os$ pip install tello-sdk==VERSION_NUMBER
