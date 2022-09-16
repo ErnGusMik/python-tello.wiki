@@ -1,3 +1,24 @@
-Welcome to the python-tello wiki!
+# Tello and RMTT SDK by ErnGusMik
 
-Currently under development...
+Last revision: v2.1.0 <br />
+For version history, please refer to VERSIONS.md.
+## Getting Started
+### Installation 
+```console
+user@os$ pip install tello-sdk
+```
+Only Windows and Mac are supported.
+### Configuration
+```python
+import tello_sdk
+tello = Tello()
+```
+### Usage 
+```python
+tello.connect()
+tello.takeoff()
+```
+* To see the advanced setup guide, please refer to the [advanced setup page](coming-soon)
+* To see more on how to use our SDK, please take a look at our Wiki (on the right)
+### License
+Licensed under the MIT license.
