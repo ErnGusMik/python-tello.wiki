@@ -1,2 +1,1 @@
-Testing
-# LOL
+Page structure coming soon
