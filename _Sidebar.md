@@ -5,3 +5,6 @@
 -- [Basic movement control](https://github.com/ErnGusMik/python-tello/wiki/Basic-movement-control) <br />
 -- -- [Advanced movement control](https://github.com/ErnGusMik/python-tello/wiki/Advanced-movement-control) <br />
 <br />
+[Mission pads](https://github.com/ErnGusMik/python-tello/wiki/Mission-Pads) <br />
+-- [Advanced mission pad control](https://github.com/ErnGusMik/python-tello/wiki/Advanced-mission-pad-control) <br />
+<br />
