@@ -8,3 +8,6 @@
 [Mission pads](https://github.com/ErnGusMik/python-tello/wiki/Mission-Pads) <br />
 -- [Advanced mission pad control](https://github.com/ErnGusMik/python-tello/wiki/Advanced-mission-pad-control) <br />
 <br />
+[Configure drone](https://github.com/ErnGusMik/python-tello/wiki/Configure-drone) <br />
+-- [Configure drone WiFi](https://github.com/ErnGusMik/python-tello/wiki/Configure-drone-WiFi) <br />
+-- [Configure drone video](https://github.com/ErnGusMik/python-tello/wiki/Configure-drone-video) <br />
