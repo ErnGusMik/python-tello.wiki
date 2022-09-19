@@ -15,10 +15,11 @@ tello = Tello()
 ```
 ### Usage 
 ```python
-tello.connect()
-tello.takeoff()
+tello.init()
 ```
-* To see the advanced setup guide, please refer to the [advanced setup page](coming-soon)
+
+* Call `tello.init()` every time the script runs.
+* To see the advanced setup guide, please refer to the [advanced setup page](https://github.com/ErnGusMik/python-tello/wiki/Advanced-setup)
 * To see more on how to use our SDK, please take a look at our Wiki (on the right)
 ### License
 Licensed under the MIT license.
