@@ -75,6 +75,13 @@ tello.get_esp32_version()
 Possible responses: string -- 'version' followed by 'esp32v' and the version number. (eg. `'version esp32v1.0.0.25'`)
 
 ---
+### Get drone's version
+```python
+tello.get_version()
+```
+Possible responses: string -- 'v' followed by the version number (eg. `'v2.05.01.19'`)
+
+---
 ### Get drone's serial number
 ```python
 tello.get_sn()
