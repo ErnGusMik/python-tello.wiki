@@ -11,3 +11,6 @@
 [Configure drone](https://github.com/ErnGusMik/python-tello/wiki/Configure-drone) <br />
 -- [Configure drone WiFi](https://github.com/ErnGusMik/python-tello/wiki/Configure-drone-WiFi) <br />
 -- [Configure drone video](https://github.com/ErnGusMik/python-tello/wiki/Configure-drone-video) <br />
+<br />
+[Read Commands](https://github.com/ErnGusMik/python-tello/wiki/Read-commands) <br />
+<br />
