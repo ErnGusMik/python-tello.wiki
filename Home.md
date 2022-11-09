@@ -1,7 +1,7 @@
 # Tello and RMTT SDK by ErnGusMik
 
-Last revision: v2.1.0 <br />
-For version history, please refer to VERSIONS.md.
+Last revision: v2.4.1 <br />
+For version history, please refer to [VERSIONS.md](https://github.com/ErnGusMik/python-tello/blob/main/VERSIONS.md)
 ## Getting Started
 ### Installation 
 ```console
