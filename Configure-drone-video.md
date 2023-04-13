@@ -22,7 +22,7 @@ tello.set_resolution(resolution)
 ```
 Possible responses: `ok` / `error` <br />
 Parameters:
-* resolution: string. Video stream resolution -- `'h'` or `'high'` for 720P, or `';'` or `'low'` for 480P.
+* resolution: string. Video stream resolution -- `'h'` or `'high'` for 720P, or `'l'` or `'low'` for 480P.
 
 ---
 ### Set video stream bitrate
